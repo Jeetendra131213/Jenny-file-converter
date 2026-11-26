@@ -31,11 +31,11 @@ http://127.0.0.1:5000
 
 ## Features
 
-- PDF to Word, Excel, and PowerPoint
-- Image format conversion
-- Video to MP3 conversion
-- PDF merging and splitting
-- Simple and responsive interface
+- PDF to Word, Excel, and PowerPoint.
+- Image format conversion.
+- Video to MP3 conversion.
+- PDF merging and splitting.
+- Simple and responsive interface.
 
 ## Technologies
 
