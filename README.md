@@ -14,7 +14,7 @@ python app.py
 
 
 
-6. Open your browser and visit:
+6. Open your browser and visit:::
 
 `text
 http://127.0.0.1:5000
