@@ -8,7 +8,7 @@
 4. Open CMD inside the project folder.
 5. Run these commands:
 
-```bash
+```bash...
 pip install -r requirements.txt
 python app.py
 
