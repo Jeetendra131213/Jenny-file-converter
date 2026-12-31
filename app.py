@@ -7,10 +7,10 @@ from converters import convert_file, merge_pdfs, split_pdf
 
 BASE = Path(os.environ.get("CONVERTER_TEMP_DIR", tempfile.gettempdir())) / "anyfile-converter"
 BASE.mkdir(parents=True, exist_ok=True)
-MAX_MB = int(os.environ.get("MAX_UPLOAD_MB", "400"))
+MAX_MB = int(os.environ.get("MAX_UPLOAD_MB", "500"))
 TTL_HOURS = int(os.environ.get("FILE_TTL_HOURS", "2"))
 app = Flask(__name__)
-app.config["MAX_CONTENT_LENGTH"] = MAX_MB * 1024 * 1024
+app.config["MAX_CONTENT_LENGTH"] = 500 * 1024 * 1024
 jobs = {}
 lock = threading.Lock()
 
