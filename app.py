@@ -10,7 +10,7 @@ BASE.mkdir(parents=True, exist_ok=True)
 MAX_MB = int(os.environ.get("MAX_UPLOAD_MB", "400"))
 TTL_HOURS = int(os.environ.get("FILE_TTL_HOURS", "2"))
 app = Flask(__name__)
-app.config["MAX_CONTENT_LENGTH"] = 400 * 1024 * 1024
+app.config["MAX_CONTENT_LENGTH"] = MAX_MB * 1024 * 1024
 jobs = {}
 lock = threading.Lock()
 
